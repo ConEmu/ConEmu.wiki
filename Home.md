@@ -13,7 +13,7 @@
   * [Delusions](http://conemu.github.io/en/Delusions.html)
   * [FAQ](http://conemu.github.io/en/ConEmuFAQ.html)
   * [Whats new](http://conemu.github.io/en/Whats_New.html)
-  * [Donate](http://conemu.github.io/en//donate.html)
+  * [Donate](http://conemu.github.io/donate.html)
 
 <h3 id="terms"><a href="http://conemu.github.io/en/ConEmuTerms.html">ConEmu Terms</a></h3>
 
