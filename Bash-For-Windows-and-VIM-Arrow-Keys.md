@@ -1,5 +1,7 @@
 # VIM Arrow Key Workaround for "Bash on Ubuntu on Windows"
 
+## This edit may no longer work on the latest conemu builds (as of 5/17/16), and may even impede functioning. Use at your own risk
+
 ***
 
 ### Reassign ctrl+v == paste keybind in ConEmu settings
