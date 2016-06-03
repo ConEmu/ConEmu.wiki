@@ -1,4 +1,11 @@
-# VIM Arrow Key Workaround for "Bash on Ubuntu on Windows"
+# Get Bash on Windows arrow keys working properly
+
+Arrow keys are **working from the box** if you use automatically generated `{bash}` task.
+
+Examine docs for details: https://conemu.github.io/en/BashOnWindows.html
+
+
+## Old workaround for VIM Arrow Keys is obsolete!
 
 ## This edit may no longer work on the latest conemu builds (as of 5/17/16), and may even impede functioning. Use at your own risk
 
