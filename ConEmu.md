@@ -8,14 +8,14 @@ my favorite shell replacement - file and archive management,
 command history and completion, powerful editor.
 
 Today, ConEmu can be used with any other console application or simple GUI tools
-(like PuTTY for example). ConEmu is an active project, open to
+(e.g. PuTTY). ConEmu is an active project, open to
 [suggestions](https://github.com/Maximus5/ConEmu/issues).
 
 <a href="http://www.fosshub.com/ConEmu.html">![Fosshub.com ConEmu mirror](https://github.com/Maximus5/ConEmu/wiki/Downloads.png)</a>
 
-Take a look at [screencast](http://dotnetsurfers.com/blog/2013/12/15/developer-tools-screencast-7-conemu/) about ConEmu.
+Take a look at this [screencast](http://dotnetsurfers.com/blog/2013/12/15/developer-tools-screencast-7-conemu/) about ConEmu.
 
-This fork grew up from ConEmu by Zoin.
+This fork grew from ConEmu by Zoin.
 
 
 ## License (BSD 3-clause)
@@ -35,30 +35,30 @@ Donate this project: <a ref="https://conemu.github.io/donate.html" rel="nofollow
 
 
 ## Description
-ConEmu starts a console program in hidden console window and provides
+ConEmu starts a console program in a hidden console window and provides
 an alternative customizable GUI window with various features:
 
   * smooth window resizing;
   * tabs and splits (panes);
-  * easy run old DOS applications (games) in Windows 7 or 64bit OS (DosBox required);
+  * easily run old DOS applications (games) in Windows 7 or 64bit OS (DosBox required);
   * quake-style, normal, maximized and full screen window graphic modes;
   * window font anti-aliasing: standard, clear type, disabled;
   * window fonts: family, height, width, bold, italic, etc.;
-  * using normal/bold/italic fonts for different parts of console simultaneously;
+  * using normal/bold/italic fonts for different parts of the console simultaneously;
   * cursor: standard console (horizontal) or GUI (vertical);
   * and more, and more...
 
 ### Far Manager related features
   * tabs for editors, viewers, panels and consoles;
   * thumbnails and tiles;
-  * show full output (1K+ lines) of last command in editor/viewer;
-  * customizable right click behaviour (long click opens context menu);
+  * show full output (1000+ lines) of the last command in editor/viewer;
+  * customizable right click behaviour (long click opens the context menu);
   * drag and drop (explorer style);
   * and more, and more...
 
 All settings are read from the registry or ConEmu.xml file, after which the
 [command line parameters](https://conemu.github.io/en/CommandLine.html)
-are applied. You may easily use several named configurations (for different PCs for example).
+are applied. You can easily use multiple named configurations (for different PCs for example).
 
 
 ## Requirements
@@ -69,8 +69,8 @@ are applied. You may easily use several named configurations (for different PCs 
 In general, ConEmu installation is easy.
 Just unpack or install to any folder and run `ConEmu.exe`.
 
-Read [Installation wiki](https://conemu.github.io/en/Installation.html)
-about release stages, distro packets, some warnings and much more...
+Read the [Installation wiki](https://conemu.github.io/en/Installation.html)
+for information on release stages, distro packing, some warnings and much more...
 
 
 ## Building from sources
