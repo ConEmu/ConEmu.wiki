@@ -1,8 +1,8 @@
 # Get Bash on Windows arrow keys working properly
 
-Arrow keys are **working from the box** if you use automatically generated `{bash}` task.
+Arrow keys are **work out of the boxif you use the automatically-generated `{bash}` task.
 
-Examine docs for details: https://conemu.github.io/en/BashOnWindows.html
+See the docs for details: https://conemu.github.io/en/BashOnWindows.html
 
 
 ## Old workaround for VIM Arrow Keys is obsolete!
