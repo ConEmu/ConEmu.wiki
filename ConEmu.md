@@ -70,7 +70,7 @@ In general, ConEmu installation is easy.
 Just unpack or install to any folder and run `ConEmu.exe`.
 
 Read the [Installation wiki](https://conemu.github.io/en/Installation.html)
-for information on release stages, distro packing, some warnings and much more...
+for information on release stages, distro packages, some warnings and much more...
 
 
 ## Building from sources
