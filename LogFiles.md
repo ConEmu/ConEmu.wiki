@@ -1,14 +1,14 @@
-#ConEmu log files
+# ConEmu log files
 
-##Why they are needed
+## Why they are needed
 
 When user reports a problem, frequently, developer needs more information than user may tell. ConEmu may write internal information in text form into log files.
 
-##How to start logging
+## How to start logging
 
 Run `ConEmu.exe` or `ConEmu64.exe` (whatever you are using) with special switch `/log`. How to do that? Simpliest way is to press *Win+R*, type (or browse) in edit field full path to `ConEmu.exe` or `ConEmu64.exe` and append `/log` switch. There are also `/log2`, `/log3` and `/log4` alternatives. Larger digit - more information will be written - ConEmu will run slower.
 
-##Where log files are created
+## Where log files are created
 
 This depends of when program folder is write-allowed. For example, running as normal user any program can't write to `C:\Program Files`.
 
