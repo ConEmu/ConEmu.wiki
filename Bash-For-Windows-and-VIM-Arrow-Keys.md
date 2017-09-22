@@ -1,6 +1,6 @@
 # Get Bash on Windows arrow keys working properly
 
-Arrow keys are **work out of the boxif you use the automatically-generated `{bash}` task.
+Arrow keys **will work out of the box** if you use the automatically-generated `{bash}` task.
 
 See the docs for details: https://conemu.github.io/en/BashOnWindows.html
 
