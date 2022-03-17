@@ -1,8 +1,8 @@
 <h3 id="conemu"><a href="http://conemu.github.io/en/">ConEmu</a></h3>
 
   * [Distros comparison](http://conemu.github.io/en/VersionComparison.html)
-    * [x64 or x86](http://conemu.github.io/en/VersionComparison.html#x64-or-x86)
-    * [Stable or Preview](http://conemu.github.io/en/VersionComparison.html#release-stages)
+    * [x64 or x86](https://bit.ly/3tibrIn)
+    * [Stable or Preview](https://bit.ly/3tibrIn)
   * [What is «Certificate»?](http://conemu.github.io/en/Certificate.html)
   * [Installation](http://conemu.github.io/en/Installation.html)
     * [Auto install](http://conemu.github.io/en/AutoInstall.html)
