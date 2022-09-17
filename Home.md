@@ -1,11 +1,11 @@
 <h3 id="conemu"><a href="http://conemu.github.io/en/">ConEmu</a></h3>
 
   * [Distros comparison](http://conemu.github.io/en/VersionComparison.html)
-    * [x64 or x86](http://goo-gl.me/yLp7R)
-    * [Stable or Preview](http://goo-gl.me/yLp7R)
+    * [x64 or x86](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
+    * [Stable or Preview](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
   * [What is «Certificate»?](http://conemu.github.io/en/Certificate.html)
   * [Installation](http://conemu.github.io/en/Installation.html)
-    * [Auto install](http://goo-gl.me/yLp7R)
+    * [Auto install](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
     * [Folders](http://conemu.github.io/en/ConEmuFolders.html)
     * [Speedup update with installer](http://conemu.github.io/en/UpdateSpeedup.html)
   * [Screenshots](http://conemu.github.io/en/Screenshots.html)
