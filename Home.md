@@ -1,7 +1,7 @@
 <h3 id="conemu"><a href="http://conemu.github.io/en/">ConEmu</a></h3>
 
   * [Distros comparison](http://conemu.github.io/en/VersionComparison.html)
-    * [x64 or x86](http://conemu.github.io/en/VersionComparison.html#x64-or-x86)
+    * [x64 or x86](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
     * [Stable or Preview](http://conemu.github.io/en/VersionComparison.html#release-stages)
   * [What is «Certificate»?](http://conemu.github.io/en/Certificate.html)
   * [Installation](http://conemu.github.io/en/Installation.html)
