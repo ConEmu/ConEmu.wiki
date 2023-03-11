@@ -3,7 +3,7 @@
   * [Distros comparison](http://conemu.github.io/en/VersionComparison.html)
     * [x64 or x86](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
     * [Stable or Preview](http://conemu.github.io/en/VersionComparison.html#release-stages)
-*[Download](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+* [Download](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
   * [What is «Certificate»?](http://conemu.github.io/en/Certificate.html)
   * [Installation](http://conemu.github.io/en/Installation.html)
     * [Auto install](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
