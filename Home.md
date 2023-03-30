@@ -1,12 +1,11 @@
 <h3 id="conemu"><a href="http://conemu.github.io/en/">ConEmu</a></h3>
 
   * [Distros comparison](http://conemu.github.io/en/VersionComparison.html)
-    * [x64 or x86](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+    * [x64 or x86](http://conemu.github.io/en/VersionComparison.html#x64-or-x86)
     * [Stable or Preview](http://conemu.github.io/en/VersionComparison.html#release-stages)
-* [Download](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
   * [What is «Certificate»?](http://conemu.github.io/en/Certificate.html)
   * [Installation](http://conemu.github.io/en/Installation.html)
-    * [Auto install](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+    * [Auto install](http://conemu.github.io/en/AutoInstall.html)
     * [Folders](http://conemu.github.io/en/ConEmuFolders.html)
     * [Speedup update with installer](http://conemu.github.io/en/UpdateSpeedup.html)
   * [Screenshots](http://conemu.github.io/en/Screenshots.html)
